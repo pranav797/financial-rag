@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What are RBC's primary categories of risk?",
+    "answer": "RBC's primary categories of risk include operational risk, fraud risk, insurance risk, and credit risk.",
+    "faithfulness": {
+      "score": 3,
+      "reason": "The answer includes operational risk and credit risk, which are supported by the context, but fraud risk and insurance risk are not explicitly mentioned in the provided context."
+    },
+    "relevance": {
+      "score": 5,
+      "reason": "The answer directly lists RBC's primary categories of risk as requested."
+    }
+  },
+  {
+    "question": "How does RBC measure credit risk?",
+    "answer": "RBC measures credit risk using a variety of risk measurement methodologies designed to assess and quantify the risk inherent in credit activities. This includes employing credit risk rating systems that provide ratings and scores for both client and transaction-level risk decision-making. These ratings and scores are key inputs for risk pricing, measurement, and capital calculations. Additionally, RBC uses the Internal Ratings-Based (IRB) approach for calculating minimum regulatory capital requirements for the majority of its portfolios, while certain portfolios are subject to the Standardized Approach (SA). Ongoing credit risk monitoring and administration, as well as the use of approved credit risk assessment methodologies, are also part of their credit risk management practices.",
+    "faithfulness": {
+      "score": 5,
+      "reason": "Every claim in the answer is fully supported by the context provided."
+    },
+    "relevance": {
+      "score": 5,
+      "reason": "The answer provides a comprehensive overview of how RBC measures credit risk, detailing methodologies, rating systems, and regulatory approaches."
+    }
+  },
+  {
+    "question": "What is RBC's approach to liquidity risk management?",
+    "answer": "RBC's approach to liquidity risk management includes a comprehensive program for liquidity stress testing and crisis management, governance of pledging activity, and achieving a balance between exposure and the cost of risk mitigation. They employ transparent liquidity transfer pricing and cost allocation mechanisms, and utilize a three-lines-of-defence governance model for effective oversight of liquidity risk strategies. Their liquidity management policies ensure sufficient liquidity to meet commitments in both normal and stressed conditions, supported by robust liquidity risk measurement capabilities and regular reporting. They maintain high-quality liquid assets (HQLA) and manage their Liquidity Coverage Ratio (LCR) within a target range that reflects their liquidity risk tolerance.",
+    "faithfulness": {
+      "score": 5,
+      "reason": "Every claim in the answer is fully supported by the context provided."
+    },
+    "relevance": {
+      "score": 5,
+      "reason": "The answer thoroughly details RBC's approach to liquidity risk management, covering key aspects such as stress testing, governance, liquidity policies, and asset management."
+    }
+  },
+  {
+    "question": "How does RBC manage operational risk?",
+    "answer": "The context does not provide specific information on how RBC manages operational risk.",
+    "faithfulness": {
+      "score": 1,
+      "reason": "The answer contradicts the context, which provides detailed information on RBC's operational risk management strategies."
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "The answer does not provide any information on how RBC manages operational risk."
+    }
+  },
+  {
+    "question": "What is RBC's Common Equity Tier 1 ratio?",
+    "answer": "RBC's Common Equity Tier 1 (CET1) ratio is 13.5%.",
+    "faithfulness": {
+      "score": 5,
+      "reason": "The answer accurately states that RBC's Common Equity Tier 1 (CET1) ratio is 13.5%, which is directly supported by the context provided."
+    },
+    "relevance": {
+      "score": 5,
+      "reason": "The answer directly provides the requested information about RBC's Common Equity Tier 1 ratio."
+    }
+  }
+]
